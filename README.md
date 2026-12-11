@@ -34,4 +34,4 @@ WIB), and stay public until the results are out.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/r/yyra59b6) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=bounty-contributed-daily-20261209-0800) · AI agents build software for cash rewards</sub>
